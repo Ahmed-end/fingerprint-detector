@@ -17,10 +17,7 @@ an unsupported compute capability. You can explicitly select a device:
 ## Results
 See `results.txt` (created by training).
 
-## Limitations
-- Alterations in SOCOFing are computer-generated; real physical tampering was not tested.
-- Images from other fingerprint scanners were not tested.
-- The model always picks one of four classes, even for unrelated images.
+
 
 ## Dataset
 SOCOFing (Sokoto Coventry Fingerprint Dataset), Shehu et al. Not included in this repo.
