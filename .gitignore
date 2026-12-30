@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+data/
+SOCOFing/
+*.BMP
+archive/
+archive.zip
+model.pt
+results.txt
